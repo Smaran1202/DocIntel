@@ -1,0 +1,18 @@
+fastapi
+uvicorn
+python-multipart
+aiofiles
+PyMuPDF
+python-docx
+Pillow
+google-genai
+python-dotenv
+SQLAlchemy
+psycopg[binary]
+chromadb
+pytesseract
+passlib[bcrypt]
+bcrypt==4.0.1
+python-jose
+email-validator
+pip freeze 
